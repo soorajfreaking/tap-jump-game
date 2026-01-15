@@ -1,0 +1,42 @@
+name: tap_jump_game
+description: "A simple tap-to-jump Flutter game"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔥 Game engine (LOCKED for emulator stability)
+  flame: ^1.23.0
+
+  # 🔊 Audio (SFX + music)
+  flame_audio: ^2.10.0
+
+  # 🍎 iOS-style icons (default Flutter dependency)
+  cupertino_icons: ^1.0.8
+
+  # 💰 Ads (for later monetization)
+  google_mobile_ads: ^7.0.0
+
+  # 💾 Local storage (score, high score, etc.)
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/hero/
+    - assets/images/backgrounds/
+    - assets/images/obstacles/
+    - assets/audio/
